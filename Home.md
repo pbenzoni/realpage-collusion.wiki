@@ -12,7 +12,3 @@ Documentation of raw data sources which may be useful for our research.
 * Analyses
 
 Descriptions of analyses we may create or have created.
-
-* Project Plans
-
-Management resources like timelines, GANTT charts, team member availability and contact information, etc.
