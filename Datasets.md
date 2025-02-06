@@ -18,6 +18,18 @@ RealPage issued an official statement denying allegations at [https://www.realpa
 
 The US Census Bureau discloses information on the total housing inventory, primarily through the American Community Survey (ACS) and American Housing Survey (AHS). See [https://data.census.gov/table?t=Housing%20Units](https://data.census.gov/table?t=Housing%20Units) and [https://www.census.gov/programs-surveys/ahs/data/interactive/ahstablecreator.html?s_areas=00000&s_year=2023&s_tablename=TABLE1&s_bygroup1=1&s_bygroup2=1&s_filtergroup1=1&s_filtergroup2=1](https://www.census.gov/programs-surveys/ahs/data/interactive/ahstablecreator.html?s_areas=00000&s_year=2023&s_tablename=TABLE1&s_bygroup1=1&s_bygroup2=1&s_filtergroup1=1&s_filtergroup2=1)
 
+## IPUMS Data
+
+IPUMS makes anonymized microdata underlying the U.S. Census publicly available. Hundreds of variables collected in the Census and ACS across decades, including annually from 2020-2023, are available. Relevant variables include data on the number of units in a responder's dwelling, dwelling characteristics like square footage and utilities, the average annual cost for owner-occupied units, and the rent level for rented units. This data does not include information on the owner of the units or whether they might use RealPage. See https://www.ipums.org/.
+
 ## Washington Post Data
 
 The Washington Post conducted [its own analysis](https://www.washingtonpost.com/business/interactive/2025/realpage-lawsuit-rent-map/?next_url=https://www.washingtonpost.com/business/interactive/2025/realpage-lawsuit-rent-map/&tid=usw_paywall) of RealPage's algorithmic software. This included their own dataset of RealPage's penetration rate by metro area, which they created manually by identifying the number of units managed by companies named in lawsuits against RealPage, then comparing to the total multifamily housing inventory according to the 2023 American Community Survey. They also provide a searchable map which flags buildings managed by the named companies. This article is paywalled.
+
+## Moody's CRE / Moody's REIS
+
+This is a panel dataset with detailed information about individual buildings and rental listings throughout the U.S. and over time. It was used by Calder-Wang and Heung Kim (2024) in their analysis. Moody's does not offer individual licenses and can only be licensed through an organization.
+
+## Dewey RentHub
+
+Dewey is a subscription service which allows access to datasets for academic use. One such dataset is RentHub, which provides ad-hoc scraped information over time at the level of individual listings. Access to Dewey datasets for an individual research team costs $3,600 per year (list price). See https://app.deweydata.io/products/b91bcce8-9c2e-4d56-8ee0-19f24837738b/package.
